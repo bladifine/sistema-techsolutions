@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Productos - TechSolutions</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <nav class="navbar">
+            <a href="index.html" class="nav-btn">🏠 Inicio</a>
+            <a href="categorias.html" class="nav-btn">📁 Categorías</a>
+            <a href="clientes.html" class="nav-btn">👥 Clientes</a>
+            <a href="ventas.html" class="nav-btn">💰 Ventas</a>
+        </nav>
+
+        <h1>📦 Inventario de Productos</h1>
+
+        <div class="form-card">
+            <h3>➕ Agregar Producto</h3>
+            <div class="form-group">
+                <select id="selCat"></select> 
+                <input type="text" id="prodNombre" placeholder="Nombre del producto">
+                <input type="number" id="prodPrecio" placeholder="Precio $" step="0.01">
+                <input type="number" id="prodCant" placeholder="Stock">
+                <button class="btn-primary" onclick="guardarProducto()">💾 Registrar</button>
+            </div>
+        </div>
+
+        <div class="table-responsive">
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Producto</th>
+                        <th>Categoría</th>
+                        <th>Precio</th>
+                        <th>Stock</th>
+                        <th>Acción</th>
+                    </tr>
+                </thead>
+                <tbody id="tablaProductos"></tbody>
+            </table>
+        </div>
+    </div>
+
+    <!-- Carga de SDK de Firebase -->
+    <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-database-compat.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

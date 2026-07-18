@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Clientes - TechSolutions</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <nav class="navbar">
+            <a href="index.html" class="nav-btn">🏠 Inicio</a>
+            <a href="ventas.html" class="nav-btn">Ir a Ventas 💰</a>
+        </nav>
+
+        <h1>👥 Gestión de Clientes</h1>
+
+        <div class="form-card">
+            <h3>➕ Nuevo Cliente</h3>
+            <div class="form-group">
+                <input type="text" id="cliNombre" placeholder="Nombre completo *">
+                <input type="email" id="cliEmail" placeholder="Correo electrónico">
+                <input type="text" id="cliTelf" placeholder="Teléfono">
+                <button class="btn-primary" onclick="agregarCliente()">💾 Guardar Cliente</button>
+            </div>
+        </div>
+
+        <div class="table-responsive">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Nombre</th>
+                        <th>Teléfono</th>
+                        <th>Acciones</th>
+                    </tr>
+                </thead>
+                <tbody id="tablaClientes"></tbody>
+            </table>
+        </div>
+    </div>
+
+    <!-- Carga de SDK de Firebase -->
+    <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-database-compat.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

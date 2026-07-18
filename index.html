@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>TechSolutions Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header-info">
+            <h1>🏢 TechSolutions C.A.</h1>
+            <p>Smart Management System v4.0</p>
+        </header>
+
+        <nav class="navbar">
+            <a href="categorias.html" class="nav-btn">📁 Categorías</a>
+            <a href="productos.html" class="nav-btn">📦 Productos</a>
+            <a href="clientes.html" class="nav-btn">👥 Clientes</a>
+            <a href="ventas.html" class="nav-btn">💰 Ventas</a>
+            <a href="recibo.html" class="nav-btn">🧾 Recibos</a>
+        </nav>
+
+        <div class="navbar">
+            <div class="form-card" style="text-align:center"><h3>📦 Prod.</h3><h2 id="stat-prod">0</h2></div>
+            <div class="form-card" style="text-align:center"><h3>👥 Cli.</h3><h2 id="stat-cli">0</h2></div>
+            <div class="form-card" style="text-align:center"><h3>💰 Vtas.</h3><h2 id="stat-vta">0</h2></div>
+        </div>
+
+        <div class="form-card" style="text-align: center;">
+            <h3>⚙️ Configuración</h3>
+            <div class="form-group" style="margin-top:15px">
+                <button class="btn-secondary" onclick="exportarDatos()">📥 Respaldo</button>
+                <button class="btn-eliminar" onclick="borrarTodo()">🗑️ Reiniciar Base de Datos</button>
+            </div>
+        </div>
+
+        <footer class="main-footer">
+            <div class="footer-brand">
+                <h4>🏢 TechSolutions C.A.</h4>
+                <p>RIF: J-12345678-9 | © 2026</p>
+            </div>
+            <div class="footer-dev">
+                <h4>📊 Sistema de Gestión</h4>
+                <p>Desarrollado por: <b>Bladimir Silva</b></p>
+                <p>Desarrollador de Software</p>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Carga de SDK de Firebase (Versión de compatibilidad) -->
+    <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-database-compat.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

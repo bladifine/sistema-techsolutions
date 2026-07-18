@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Categorías - TechSolutions</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <nav class="navbar">
+            <a href="index.html" class="nav-btn">🏠 Inicio</a>
+            <a href="productos.html" class="nav-btn">📦 Productos →</a>
+        </nav>
+
+        <h1>📁 Gestión de Categorías</h1>
+
+        <div class="form-card">
+            <h3>➕ Nueva Categoría</h3>
+            <div class="form-group">
+                <input type="text" id="catNombre" placeholder="Ej: Electrónica, Computación...">
+                <button class="btn-primary" onclick="guardarCategoria()">💾 Guardar</button>
+            </div>
+        </div>
+
+        <div class="table-responsive">
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Nombre</th>
+                        <th>Acciones</th>
+                    </tr>
+                </thead>
+                <tbody id="tablaCategorias"></tbody>
+            </table>
+        </div>
+    </div>
+
+    <!-- Carga de SDK de Firebase -->
+    <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-database-compat.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

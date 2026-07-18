@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recibos - TechSolutions C.A.</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header-info">
+            <div class="company-info">
+                <h2>🏢 TechSolutions C.A.</h2>
+                <p class="company-motto">"Innovación y Tecnología para tu Negocio"</p>
+            </div>
+        </div>
+
+        <nav class="navbar">
+            <a href="ventas.html" class="nav-btn">💰 Ventas ←</a>
+            <span class="nav-title" style="align-self: center; font-weight: bold; text-align: center;">🧾 Módulo de Recibos</span>
+            <a href="index.html" class="nav-btn">🏠 Inicio →</a>
+        </nav>
+
+        <h1>🧾 Impresión de Recibos</h1>
+        <p class="subtitle" style="text-align: center; margin-bottom: 20px;">Generar e imprimir recibos de compra por cliente</p>
+
+        <div class="form-card">
+            <h3>📋 Seleccionar para Recibo</h3>
+            <div class="form-group">
+                <select id="reciboClienteId" onchange="actualizarSelectVentasPorCliente()">
+                    <option value="">Seleccionar cliente</option>
+                </select>
+                <select id="reciboVentaId">
+                    <option value="">Todas las ventas</option>
+                </select>
+            </div>
+            <div class="action-buttons" style="margin-top: 20px; display: flex; gap: 10px; flex-wrap: wrap;">
+                <button class="btn-primary" onclick="generarRecibo()">🔍 Generar Recibo</button>
+                <button class="btn-secondary" style="background: #f59e0b;" onclick="window.print()">🖨️ Imprimir Recibo</button>
+                <button class="btn-eliminar" onclick="document.getElementById('reciboContenido').innerHTML = '<div class=\'recibo-placeholder\'>📄 Seleccione un cliente para generar su recibo</div>'">🗑️ Limpiar</button>
+            </div>
+        </div>
+
+        <div id="reciboContenido" class="recibo-container" style="margin-top:20px;">
+            <div class="recibo-placeholder" style="text-align: center; padding: 40px; background: rgba(0,0,0,0.2); border-radius: 15px;">
+                📄 Seleccione un cliente para generar su recibo
+            </div>
+        </div>
+
+        <footer class="main-footer">
+            <div class="footer-section">
+                <h4>📊 Sistema de Gestión</h4>
+                <p>Desarrollado por: Bladimir Silva</p>
+                <p>Desarrollador de Software</p>
+            </div>
+            <div class="footer-section">
+                <h4>🏢 TechSolutions C.A.</h4>
+                <p>RIF: J-12345678-9 | © 2026</p>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Carga de SDK de Firebase -->
+    <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-database-compat.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

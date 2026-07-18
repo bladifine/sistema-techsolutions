@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ventas - TechSolutions</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <nav class="navbar">
+            <a href="index.html" class="nav-btn">🏠 Inicio</a>
+            <a href="clientes.html" class="nav-btn">👥 Clientes</a>
+            <a href="productos.html" class="nav-btn">📦 Productos</a>
+            <a href="recibo.html" class="nav-btn">🧾 Recibos</a>
+        </nav>
+
+        <h1>💰 Nueva Venta</h1>
+
+        <div class="form-card">
+            <div class="form-group">
+                <select id="ventaClienteId"></select>
+                <select id="ventaProductoId"></select>
+                <input type="number" id="ventaCantidad" value="1" min="1">
+                <button class="btn-primary" onclick="agregarAlCarrito()">➕ Añadir</button>
+            </div>
+        </div>
+
+        <h3>🛒 Carrito</h3>
+        <div class="table-responsive">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Producto</th>
+                        <th>Cant.</th>
+                        <th>Precio</th>
+                        <th>Subtotal</th>
+                        <th>Acción</th>
+                    </tr>
+                </thead>
+                <tbody id="tablaCarrito"></tbody>
+            </table>
+        </div>
+
+        <div class="form-card" style="text-align: right; margin-top: 20px;">
+            <h2>Total: $<span id="totalVenta">0.00</span></h2>
+            <button class="btn-primary" style="background: #10b981;" onclick="finalizarVenta()">✅ Procesar Venta</button>
+        </div>
+    </div>
+
+    <!-- Carga de SDK de Firebase -->
+    <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-database-compat.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
